@@ -62,7 +62,16 @@ Formula1-Motorsports-Analytics/
 │   ├── 04_Verify_Keys.sql
 │   └── 05_Analysis_Queries.sql
 ├── Screenshots/
-└── Dataset
+└── Dataset/
+│   ├── circuits.csv
+│   ├── constructors.csv
+│   ├── drivers.csv
+│   ├── lap_times.csv
+│   ├── pit_stops.csv
+│   ├── qualifying.csv
+│   ├── races.csv
+│   ├── results.csv
+│   └── status.csv
 ```
 
 ## Database Implementation
